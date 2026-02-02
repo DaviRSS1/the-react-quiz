@@ -1,4 +1,8 @@
-function FinishScreen({ maxPossiblePoints, points, highscore, dispatch }) {
+import { useQuiz } from "../../contexts/QuizContext/useQuiz";
+
+function FinishScreen() {
+  const { maxPossiblePoints, points, highscore, dispatch } = useQuiz();
+
   const percent = (points / maxPossiblePoints) * 100;
 
   let emoji;
