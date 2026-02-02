@@ -1,16 +1,92 @@
-# React + Vite
+# 🧠 The React Quiz
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**The React Quiz** is a React application built for **study purposes**, created to practice and deeply understand state management using the `useReducer` hook through a quiz-style project.
 
-Currently, two official plugins are available:
+The app fetches questions from a local API, manages multiple application states (loading, error, ready, active, finished), and guides the user through a timed quiz experience — all with a clear reducer-driven architecture.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🔗 **Live demo:**  
+https://the-react-quiz-chi.vercel.app/
 
-## React Compiler
+Feel free to explore the code and experiment with it!
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🎯 Purpose of the Project
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+This project was developed **to practice and reinforce the `useReducer` hook**, focusing on scenarios where state logic becomes more complex and centralized state management is beneficial.
+
+The main goals were to:
+
+- Understand when `useReducer` is preferable over `useState`
+- Practice reducer patterns similar to Redux
+- Handle multiple UI states in a predictable way
+- Improve overall React architecture and readability
+
+It is **not intended as a production app**, but as a learning-focused project.
+
+---
+
+## 🚀 Features
+
+- ❓ Quiz with multiple-choice questions
+- ⏳ Countdown timer per quiz session
+- 📊 Progress tracking
+- ✅ Visual feedback for correct and wrong answers
+- 🧠 Final score and quiz summary
+- 🔄 Restart quiz functionality
+- ⚠️ Loading and error handling states
+
+---
+
+## 🛠️ Tech Stack
+
+- React
+- JavaScript (ES6+)
+- useReducer
+- Vite
+- CSS
+- Local API (JSON Server)
+
+---
+
+## 🧠 Concepts Practiced
+
+This project was intentionally used to practice and revisit:
+
+- useReducer for complex state management
+- Reducer actions and state transitions
+- Centralized application state
+- Conditional rendering based on app status
+- Side effects with useEffect
+- Async data fetching
+- Error and loading handling
+- Derived state (score, progress, remaining time)
+- Component decomposition
+- Separation of concerns
+
+---
+
+## ⚠️ Notes
+
+- This project was created **only for learning purposes**
+- Questions are fetched from a local API during development
+- Styling focuses on clarity and functionality, not visual polish
+- The project structure prioritizes learning over scalability
+
+---
+
+## 📌 What I Learned / Reinforced
+
+- When and why to use `useReducer` instead of multiple `useState` calls
+- How reducers make state transitions explicit and predictable
+- How to model UI states (`loading`, `error`, `ready`, `active`, `finished`)
+- How to handle async logic alongside reducers
+- How to write more maintainable and readable React code
+
+---
+
+## 👤 Author
+
+Developed by **Davi**  
+LinkedIn: https://www.linkedin.com/in/davi-reghim-13b995272/  
+GitHub: https://github.com/DaviRSS1
